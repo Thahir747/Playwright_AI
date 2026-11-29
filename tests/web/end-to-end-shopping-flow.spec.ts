@@ -14,7 +14,7 @@ import { Helper } from '../../utils/helper';
 
 test.setTimeout(90_000);
 
-test('End-to-End Shopping Flow @master @sanity @regression @web', async ({
+test('End-to-End Shopping Flow @e2e @master @sanity @regression @web', async ({
     accountPage,
     cartPage,
     homePage,
