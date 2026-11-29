@@ -1,0 +1,23 @@
+[
+    
+    {
+    "emaill":"femtha@gmail.com",
+    "passwordd":"test123",
+    "validityy":"valid"
+},
+{
+    "emaill":"sam@gmail.com",
+    "passwordd":"test123ada",
+    "validityy":"invalid"
+},
+{
+    "emaill":"teena@gmail.com",
+    "passwordd":"test123dsdgf",
+    "validityy":"invalid"
+},
+{
+    "emaill":"",
+    "passwordd":"",
+    "validityy":"invalid"
+}
+]
