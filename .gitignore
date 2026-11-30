@@ -7,6 +7,7 @@ node_modules/
 
 /prompts/
 /documents/
+
 # Environment & secrets
 .env
 playwright-mcp-context.md
@@ -29,3 +30,9 @@ playwright-mcp-context.md
 .commandcode/
 .playwright-cli/
 .playwright-mcp/
+
+# Docker
+Dockerfile
+docker-compose.yml
+docker-entrypoint.sh
+.dockerignore
