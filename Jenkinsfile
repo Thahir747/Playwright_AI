@@ -58,6 +58,12 @@ pipeline {
         powershell 'Copy-Item .env.example .env -ErrorAction SilentlyContinue'
       }
     }
+
+    stage('Setup Environment') {
+    steps {
+        bat 'copy /Y .env.sample .env'
+    }
+}
     
     stage('▶️ Run Playwright Tests') {
       steps {
